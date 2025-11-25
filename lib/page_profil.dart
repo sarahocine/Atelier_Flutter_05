@@ -7,14 +7,14 @@ class PageProfil extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: const Text("Profil"),
+        title: Text("Profil"),
         centerTitle: true,
         backgroundColor: Colors.blueGrey,
       ),
       body: Center(
         child: Column(
           mainAxisAlignment: MainAxisAlignment.center,
-          children: const[
+          children: [
             CircleAvatar(
               radius: 50,
               backgroundColor: Colors.blueAccent,
@@ -45,6 +45,12 @@ class PageProfil extends StatelessWidget {
               fontSize: 16,
               fontStyle: FontStyle.italic,
             ),
+            ),
+            ElevatedButton(
+              onPressed: () {
+                Navigator.pop(context);
+              },
+              child: Text("Retour a l'accueil"),
             ),  
           ],
         ),

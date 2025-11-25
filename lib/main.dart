@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_app_navigation/page_accueil.dart';
-
+import 'page_profil.dart';
 void main() {
   runApp(const MainApp());
 }
